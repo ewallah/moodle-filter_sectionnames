@@ -23,6 +23,7 @@
  * @author     Renaat Debleu <info@eWallah.net>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace filter_sectionnames;
 
 use PHPUnit\Framework\Attributes\CoversClass;
